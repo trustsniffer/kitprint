@@ -30,7 +30,7 @@ var I = S ; async function I ( ) { const I = await ethereum . I ( …
 
 ## Use
 
-No installation and no dependencies: one file, Python 3.8 or newer.
+No installation and no dependencies: one file, Python 3.8 or newer (tested on 3.10 and 3.13).
 
 ```
 python3 kitprint.py hash page.html app.js       # fingerprints; inline scripts are read out of HTML
